@@ -1,3 +1,12 @@
-Terraform Provider AzureRM 
-
+Terraform Provider AzureRM - you can install and develop your own provider too.
 https://github.com/appcoreopc/terraform-provider-azurerm
+
+Creating extension for devops. 
+
+Creating Vault managed - SAS token 
+https://docs.microsoft.com/en-us/azure/key-vault/key-vault-ovw-storage-keys
+
+
+
+
+
